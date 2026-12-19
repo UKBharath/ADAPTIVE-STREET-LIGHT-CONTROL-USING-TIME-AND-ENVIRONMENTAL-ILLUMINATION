@@ -16,44 +16,18 @@ This system helps improve energy efficiency, reduce manual operation, and provid
 - Reduce unnecessary electricity consumption.
 - Develop an energy-efficient and intelligent street lighting system.
 
-## ⚙️ Block Diagram
+ # Components #
+S.No	Component	Quantity	Purpose
+1	LPC2148 ARM7 board	1	Controls the whole system
+2	LDR sensor	1	Senses surrounding light
+3	16x2 LCD	1	Displays time and status
+4	4x4 keypad	1	Enters settings
+5	Push button	1	Opens the menu
+6	LEDs	4	Act as street lights
+7	Resistors	As required	Limit current and support the LDR
+8	Power supply	1	Powers the board
+9	USB-UART cable	1	Loads the program 
 
-```text
-       RTC Module
-           |
-           v
-     Time Information
-           |
-           v
-LDR Sensor ---> Microcontroller
-           |         |
-           |         v
-           |    Decision Logic
-           |         |
-           |         v
-           |    PWM Controller
-           |         |
-           |         v
-           |     LED Driver
-           |         |
-           |         v
-           |   LED Street Light
-           |
-     Ambient Light
-```
-
-## 🔧 Components Required
-
-| S.No | Component | Purpose |
-|---|---|---|
-| 1 | Arduino Uno / ESP32 | Main controller |
-| 2 | LDR Sensor | Detects ambient illumination |
-| 3 | RTC DS3231 Module | Provides real-time information |
-| 4 | LED Street Light | Lighting output |
-| 5 | LED Driver | Controls LED power |
-| 6 | Power Supply | Provides electrical power |
-| 7 | Resistors | Sensor interfacing |
-| 8 | Connecting Wires | Circuit connections |
 
 ## ⚙️ Working Principle
 
