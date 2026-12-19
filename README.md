@@ -16,18 +16,19 @@ This system helps improve energy efficiency, reduce manual operation, and provid
 - Reduce unnecessary electricity consumption.
 - Develop an energy-efficient and intelligent street lighting system.
 
- # Components #
-S.No	Component	Quantity	Purpose
-1	LPC2148 ARM7 board	1	Controls the whole system
-2	LDR sensor	1	Senses surrounding light
-3	16x2 LCD	1	Displays time and status
-4	4x4 keypad	1	Enters settings
-5	Push button	1	Opens the menu
-6	LEDs	4	Act as street lights
-7	Resistors	As required	Limit current and support the LDR
-8	Power supply	1	Powers the board
-9	USB-UART cable	1	Loads the program 
+## 🔧 Components Required
 
+| S.No | Component | Quantity | Purpose |
+|:---:|---|:---:|---|
+| 1 | LPC2148 ARM7 Board | 1 | Controls the whole system |
+| 2 | LDR Sensor | 1 | Senses surrounding light |
+| 3 | 16×2 LCD | 1 | Displays time and status |
+| 4 | 4×4 Keypad | 1 | Enters settings |
+| 5 | Push Button | 1 | Opens the menu |
+| 6 | LEDs | 4 | Act as street lights |
+| 7 | Resistors | As required | Limit current and support the LDR |
+| 8 | Power Supply | 1 | Powers the board |
+| 9 | USB-UART Cable | 1 | Loads the program |
 
 ## ⚙️ Working Principle
 
